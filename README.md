@@ -123,3 +123,11 @@ docs/             guides, design system, roadmap, history
 | `npm run build` | Production build (type-checked) |
 | `npm run start` | Serve the production build |
 | `npm run lint` | ESLint |
+
+## Contributing
+
+Contributions are welcome — bug reports, docs, tests and features. See [CONTRIBUTING.md](CONTRIBUTING.md) to get set up.
+
+## License
+
+MedFlow is open source under the [MIT License](LICENSE).
