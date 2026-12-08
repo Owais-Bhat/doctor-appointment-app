@@ -1,5 +1,10 @@
 # MedFlow — Doctor Appointment App
 
+[![CI](https://github.com/Owais-Bhat/doctor-appointment-app/actions/workflows/ci.yml/badge.svg)](https://github.com/Owais-Bhat/doctor-appointment-app/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Good first issues](https://img.shields.io/github/issues/Owais-Bhat/doctor-appointment-app/good%20first%20issue?label=good%20first%20issues)](https://github.com/Owais-Bhat/doctor-appointment-app/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+
 Book doctors, manage clinic schedules, and run the platform — in one Next.js app with three portals:
 
 | Portal | Path | Who |
@@ -126,7 +131,9 @@ docs/             guides, design system, roadmap, history
 
 ## Contributing
 
-Contributions are welcome — bug reports, docs, tests and features. See [CONTRIBUTING.md](CONTRIBUTING.md) to get set up.
+Contributions are welcome — bug reports, docs, tests and features. See [CONTRIBUTING.md](CONTRIBUTING.md) to get set up, and pick something from the [good first issues](https://github.com/Owais-Bhat/doctor-appointment-app/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to start.
+
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md), and report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
 

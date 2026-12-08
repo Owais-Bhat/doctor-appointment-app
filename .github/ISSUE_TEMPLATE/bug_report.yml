@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in MedFlow isn't working as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please **don't** include real patient data, passwords or API keys.
+        For security problems, use [private vulnerability reporting](../security/advisories/new) instead.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Patient portal (/client)
+        - Doctor portal (/admin)
+        - Super admin (/super-admin)
+        - Mobile app (Expo)
+        - Landing / legal pages
+        - API / backend
+        - Setup / docs
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: Browser / device, local or deployed, and which optional services are configured (Supabase, Razorpay, Daily, Twilio...).
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or logs

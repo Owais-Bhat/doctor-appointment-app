@@ -48,9 +48,22 @@ npm run dev                  # http://localhost:3000
   - New Supabase tables need Row Level Security policies.
 - **Database changes:** add a new numbered file in `supabase/migrations/` and update `supabase/schema.sql`.
 
+## Using AI tools
+
+AI assistants (Claude, Copilot, Cursor, ...) are welcome here, but you are responsible for what you submit:
+
+- Read and understand every line before opening a pull request, and be ready to explain it in review.
+- Run the app and test the change yourself — don't rely on the AI saying it works.
+- Keep AI-assisted PRs small and focused; large, untested AI-generated PRs will be closed.
+- Mention in the PR description if a significant part was AI-generated.
+
 ## Reporting a security issue
 
-Please **do not** open a public issue for security problems. Contact the maintainer privately through GitHub instead, with details and steps to reproduce.
+Please **do not** open a public issue for security problems. See [SECURITY.md](SECURITY.md) for how to report them privately.
+
+## Code of Conduct
+
+Everyone taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
 

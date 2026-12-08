@@ -1,5 +1,8 @@
 # MedFlow — Future Improvements
 
+> **Note:** this list is out of date — many items below have since been built or removed.
+> The [GitHub issues](https://github.com/Owais-Bhat/doctor-appointment-app/issues) are the current source of truth for open work.
+
 This document tracks what remains to build or fix, grouped by priority. Everything in the current codebase that is wired up and working is excluded. This is only what's left.
 
 ---
