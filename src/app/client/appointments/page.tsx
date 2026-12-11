@@ -115,6 +115,8 @@ function VisitCard({
   const [rating, setRating] = useState(5);
   const [comment, setComment] = useState("");
   const [reviewed, setReviewed] = useState(false);
+// Capture "now" once per card so the render stays pure.
+const [now] = useState(() => Date.now());
 
   const name = doctorName(visit.doctor_profiles?.profiles?.full_name);
   const TypeIcon = TYPE_ICON[visit.consultation_type as keyof typeof TYPE_ICON] ?? Building2;
@@ -124,7 +126,7 @@ function VisitCard({
   const paid = payment?.kind === "paid";
   // Patients can cancel (with a full refund) until the visit starts
   const startsAt = clinicInstant(visit.appointment_date, visit.appointment_time.substring(0, 5)).getTime();
-  const canCancel = (status === "pending" || status === "confirmed") && Date.now() < startsAt;
+  const canCancel = (status === "pending" || status === "confirmed") && now < startsAt;
 
   const cancel = async () => {
     setBusy(true);
